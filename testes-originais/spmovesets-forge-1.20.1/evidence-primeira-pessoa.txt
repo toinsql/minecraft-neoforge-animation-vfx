@@ -1,0 +1,479 @@
+SPM AUDIT preparando mundo integrado tela=TitleScreen
+SPM AUDIT START nativos=70
+SPM AUDIT GAMETEST PASS closedlockcannotbebrokenorblownup
+SPM AUDIT GAMETEST FAIL guadanasiega net.minecraft.gametest.framework.GameTestAssertException: colmillo: no le pega al muñeco 1
+SPM AUDIT GAMETEST FAIL harvestedaltardropstheplainone net.minecraft.gametest.framework.GameTestAssertException: el CAPULLO picado suelta 0 altares
+SPM AUDIT GAMETEST PASS nodachiimpulso
+SPM AUDIT GAMETEST FAIL glacialsuelo net.minecraft.gametest.framework.GameTestAssertException: colmillo: la corona no le pega al muñeco 0
+SPM AUDIT GAMETEST PASS realmdatafitstemplatesandlayout
+SPM AUDIT GAMETEST FAIL baculoraices net.minecraft.gametest.framework.GameTestAssertException: colmillo: no atrapa al muñeco 0
+SPM AUDIT GAMETEST FAIL presenceandlandings net.minecraft.gametest.framework.GameTestAssertException: caer de 6 bloques no aterriza con su elemento: null
+SPM AUDIT GAMETEST PASS interruptedopeningfinisheswhensomeoneisnear
+SPM AUDIT GAMETEST PASS portalopenswithkeysleadstothebossandback
+SPM AUDIT GAMETEST PASS secondfreezeisrefusedandaisurvives
+SPM AUDIT GAMETEST PASS colmillobotin
+SPM AUDIT GAMETEST FAIL dummycountsdamageandswitchesmodes net.minecraft.gametest.framework.GameTestAssertException: muñeco: el peto se queda también en la mano; no se quita el peto; el peto no vuelve al inventario; el peto vuelve a la mano; Shift + golpe no lo recoge; al recogerlo no vuelve al inventario
+SPM AUDIT GAMETEST PASS bluewhileredcharges
+SPM AUDIT GAMETEST PASS teslapaso
+SPM AUDIT GAMETEST PASS bluerightafterred
+SPM AUDIT GAMETEST PASS portalwithoutroominsidetheborderkeepsthekeys
+SPM AUDIT GAMETEST FAIL bluefieldwhileredchargeswithshift net.minecraft.gametest.framework.GameTestAssertException: campo del Azul (Shift) mientras se carga el Rojo, y soltar el Rojo con Shift: el Rojo y el Azul no han acabado en Púrpura
+SPM AUDIT GAMETEST PASS cuchillascompas
+SPM AUDIT GAMETEST PASS redrightafterblue
+SPM AUDIT GAMETEST PASS redandbluedonotblockeachother
+SPM AUDIT GAMETEST PASS atsucleansuponclear
+SPM AUDIT GAMETEST PASS clearallmodeffects
+SPM AUDIT GAMETEST FAIL mazopeso net.minecraft.gametest.framework.GameTestAssertException: colmillo: estampa al que está en el suelo
+SPM AUDIT GAMETEST FAIL glacialenemigo net.minecraft.gametest.framework.GameTestAssertException: colmillo: no le da
+SPM AUDIT GAMETEST FAIL colmillotornado net.minecraft.gametest.framework.GameTestAssertException: colmillo: no levanta al muñeco 0
+SPM AUDIT GAMETEST PASS realmkeepsplayersandbosssafe
+SPM AUDIT GAMETEST PASS frostgroundsparescontainersandrestoresminedice
+SPM AUDIT GAMETEST PASS aroconstelacion
+SPM AUDIT GAMETEST PASS bluethenshiftredinairwithouttarget
+SPM AUDIT GAMETEST FAIL bluethenchargedred net.minecraft.gametest.framework.GameTestAssertException: Azul y luego Rojo cargado: no ha habido Púrpura | t0 rojo -, azul - | t30 BLUE E100 | t30 rojo -, azul 0 | t49 rojo -, azul 0 volando | t52 RED_HOLD E50 | t52 rojo 10, azul 0 volando | t62 RED_RELEASE E0 | t62 rojo 20, azul 0 volando | t102 rojo -, azul 0 volando | t150 rojo -, azul 0
+SPM AUDIT GAMETEST PASS blueinhandthenchargedred
+SPM AUDIT GAMETEST FAIL fieldthenchargedred net.minecraft.gametest.framework.GameTestAssertException: campo del Azul y luego Rojo cargado: no ha habido Púrpura | t0 rojo -, azul - | t30 BLUE_FIELD E100 | t30 rojo -, azul 2 | t35 RED_HOLD E50 | t35 rojo 10, azul 2 | t60 RED_RELEASE E0 | t60 rojo 20, azul 2 | t100 rojo -, azul 2
+SPM AUDIT GAMETEST PASS bluethenshiftredonground
+SPM AUDIT GAMETEST PASS blueinhandthenshiftred
+SPM AUDIT GAMETEST FAIL bluethenshiftredinair net.minecraft.gametest.framework.GameTestAssertException: Azul y luego el teletransporte del Rojo: ha salido el Púrpura 4 y tenía que ser el 3 | t0 rojo -, azul - | t30 BLUE E100 | t30 rojo -, azul 0 | t49 rojo -, azul 0 volando | t50 RED_SHIFT_AIR E50 | t50 rojo -, azul -, Púrpura 4 | t101 rojo -, azul -
+SPM AUDIT GAMETEST PASS glacialescarcha
+SPM AUDIT GAMETEST PASS baculofotosintesis
+SPM AUDIT GAMETEST FAIL fieldthenshiftred net.minecraft.gametest.framework.GameTestAssertException: campo del Azul y luego Rojo con Shift: no ha habido Púrpura | t0 rojo -, azul - | t30 BLUE_FIELD E100 | t30 rojo -, azul 2 | t45 RED_SHIFT_GROUND E50 | t45 rojo 1, azul 2 | t59 rojo -, azul 2
+SPM AUDIT GAMETEST PASS redflyingthenblue
+SPM AUDIT GAMETEST PASS katanapaso
+SPM AUDIT GAMETEST PASS teslacarga
+SPM AUDIT GAMETEST PASS pulserasonda
+SPM AUDIT GAMETEST PASS guadanacosecha
+SPM AUDIT GAMETEST PASS nodachidiagnostico
+SPM AUDIT GAMETEST FAIL mazoingravidez net.minecraft.gametest.framework.GameTestAssertException: colmillo: no flota el muñeco 0 (-0.10934921395754316)
+SPM AUDIT GAMETEST PASS chargingredthenbluethenrelease
+SPM AUDIT GAMETEST FAIL placingtheitem net.minecraft.gametest.framework.GameTestAssertException: con el objeto 1 gacha {BlockStateTag:{style:"capullo"}} no se pone el altar (CONSUME, Block{minecraft:air})
+SPM AUDIT GAMETEST PASS itemsandpickblock
+SPM AUDIT GAMETEST PASS bothskinscomeouthalfandhalf
+SPM AUDIT GAMETEST PASS hoopshapeturnswithitsfront
+SPM AUDIT GAMETEST FAIL aroorbita net.minecraft.gametest.framework.GameTestAssertException: colmillo: el aro no alcanza al muñeco 0
+SPM AUDIT GAMETEST PASS shiftredthenfield
+SPM AUDIT GAMETEST FAIL chargingredthenfieldthenrelease net.minecraft.gametest.framework.GameTestAssertException: Rojo cargando, campo y soltar el Rojo: no ha habido Púrpura | t0 rojo -, azul - | t30 RED_HOLD E100 | t30 rojo 10, azul - | t40 BLUE_FIELD E50 | t40 rojo 10, azul 2 | t70 RED_RELEASE E0 | t70 rojo 21, azul 2 | t115 rojo -, azul 2
+SPM AUDIT GAMETEST PASS shiftredongroundthenblue
+SPM AUDIT GAMETEST PASS nitasealgiverstepsasideandpitcrosses
+SPM AUDIT GAMETEST FAIL shiftredinairthenbluewhilemarking net.minecraft.gametest.framework.GameTestAssertException: teletransporte del Rojo y Azul mientras marca: no ha habido Púrpura | t0 rojo -, azul - | t30 RED_SHIFT_AIR E100 | t36 BLUE E50 | t36 rojo -, azul 0 | t55 rojo -, azul 0 volando
+SPM AUDIT GAMETEST FAIL shiftredinairthenbluebehindtarget net.minecraft.gametest.framework.GameTestAssertException: teletransporte del Rojo y Azul ya a su espalda: no ha habido Púrpura | t0 rojo -, azul - | t30 RED_SHIFT_AIR E100 | t56 BLUE E50 | t56 rojo -, azul 0 | t75 rojo -, azul 0 volando
+SPM AUDIT GAMETEST PASS redflyingthenfield
+SPM AUDIT GAMETEST PASS cuchillasremolino
+SPM AUDIT GAMETEST PASS deathscarrytheirelement
+SPM AUDIT GAMETEST PASS pulserasritmo
+SPM AUDIT GAMETEST FAIL lanzalanzamiento net.minecraft.gametest.framework.GameTestAssertException: colmillo: le pega al de lejos
+SPM AUDIT GAMETEST PASS colmillobrasas
+SPM AUDIT GAMETEST PASS portalissyncedfromafar
+SPM AUDIT GAMETEST PASS lanzagracia
+SPM AUDIT GAMETEST PASS voidunderroofwithping
+SPM AUDIT GAMETEST PASS voidatworldtopdoesnotcast
+SPM AUDIT GAMETEST PASS katanavelo
+SPM AUDIT GAMETEST PASS voidwithoutroomdoesnotopen
+SPM AUDIT GAMETEST RESULT 49/70
+SPM AUDIT PASS suite
+SPM AUDIT preparando mundo integrado tela=AccessibilityOnboardingScreen
+SPM AUDIT VISUAL cases=20 output=F:\Minecraft\Auditoria VFX\SPMovesets\primeira-pessoa
+SPM AUDIT FIXTURE atsu-ab1 identidade=ATSU
+SPM AUDIT FRAME atsu-ab1-t025-antes
+SPM AUDIT CAST atsu-ab1 via canal Forge
+SPM AUDIT FRAME atsu-ab1-t031-pressionado
+SPM AUDIT FRAME atsu-ab1-t033-pressionado
+SPM AUDIT FRAME atsu-ab1-t036-pressionado
+SPM AUDIT FRAME atsu-ab1-t039-pressionado
+SPM AUDIT FRAME atsu-ab1-t041-pre-soltura
+SPM AUDIT FRAME atsu-ab1-t043-apos-soltura
+SPM AUDIT FRAME atsu-ab1-t045-apos-soltura
+SPM AUDIT FRAME atsu-ab1-t048-apos-soltura
+SPM AUDIT FRAME atsu-ab1-t052-apos-soltura
+SPM AUDIT FRAME atsu-ab1-t058-apos-soltura
+SPM AUDIT FRAME atsu-ab1-t066-apos-soltura
+SPM AUDIT FRAME atsu-ab1-t078-apos-soltura
+SPM AUDIT FRAME atsu-ab1-t094-apos-soltura
+SPM AUDIT FRAME atsu-ab1-t114-apos-soltura
+SPM AUDIT ENERGY atsu-ab1 before=100.0 minimum=38.0
+SPM AUDIT FRAME atsu-ab1-t146-apos-soltura
+SPM AUDIT FIXTURE darky-ab1 identidade=DARKY
+SPM AUDIT FRAME darky-ab1-t025-antes
+SPM AUDIT CAST darky-ab1 via canal Forge
+SPM AUDIT FRAME darky-ab1-t031-pressionado
+SPM AUDIT FRAME darky-ab1-t033-pressionado
+SPM AUDIT FRAME darky-ab1-t036-pressionado
+SPM AUDIT FRAME darky-ab1-t039-pressionado
+SPM AUDIT FRAME darky-ab1-t041-pre-soltura
+SPM AUDIT FRAME darky-ab1-t043-apos-soltura
+SPM AUDIT FRAME darky-ab1-t045-apos-soltura
+SPM AUDIT FRAME darky-ab1-t048-apos-soltura
+SPM AUDIT FRAME darky-ab1-t052-apos-soltura
+SPM AUDIT FRAME darky-ab1-t058-apos-soltura
+SPM AUDIT FRAME darky-ab1-t066-apos-soltura
+SPM AUDIT FRAME darky-ab1-t078-apos-soltura
+SPM AUDIT FRAME darky-ab1-t094-apos-soltura
+SPM AUDIT FRAME darky-ab1-t114-apos-soltura
+SPM AUDIT ENERGY darky-ab1 before=100.0 minimum=0.0
+SPM AUDIT FRAME darky-ab1-t146-apos-soltura
+SPM AUDIT FIXTURE goddy-ab1 identidade=GODDY
+SPM AUDIT FRAME goddy-ab1-t025-antes
+SPM AUDIT CAST goddy-ab1 via canal Forge
+SPM AUDIT FRAME goddy-ab1-t031-pressionado
+SPM AUDIT FRAME goddy-ab1-t033-pressionado
+SPM AUDIT FRAME goddy-ab1-t036-pressionado
+SPM AUDIT FRAME goddy-ab1-t039-pressionado
+SPM AUDIT FRAME goddy-ab1-t041-pre-soltura
+SPM AUDIT FRAME goddy-ab1-t043-apos-soltura
+SPM AUDIT FRAME goddy-ab1-t045-apos-soltura
+SPM AUDIT FRAME goddy-ab1-t048-apos-soltura
+SPM AUDIT FRAME goddy-ab1-t052-apos-soltura
+SPM AUDIT FRAME goddy-ab1-t058-apos-soltura
+SPM AUDIT FRAME goddy-ab1-t066-apos-soltura
+SPM AUDIT FRAME goddy-ab1-t078-apos-soltura
+SPM AUDIT FRAME goddy-ab1-t094-apos-soltura
+SPM AUDIT FRAME goddy-ab1-t114-apos-soltura
+SPM AUDIT FRAME goddy-ab1-t146-apos-soltura
+SPM AUDIT ENERGY goddy-ab1 before=100.0 minimum=70.0
+SPM AUDIT FIXTURE lectro-ab1 identidade=LECTRO
+SPM AUDIT FRAME lectro-ab1-t025-antes
+SPM AUDIT CAST lectro-ab1 via canal Forge
+SPM AUDIT FRAME lectro-ab1-t031-pressionado
+SPM AUDIT FRAME lectro-ab1-t033-pressionado
+SPM AUDIT FRAME lectro-ab1-t036-pressionado
+SPM AUDIT FRAME lectro-ab1-t039-pressionado
+SPM AUDIT FRAME lectro-ab1-t041-pre-soltura
+SPM AUDIT FRAME lectro-ab1-t043-apos-soltura
+SPM AUDIT FRAME lectro-ab1-t045-apos-soltura
+SPM AUDIT FRAME lectro-ab1-t048-apos-soltura
+SPM AUDIT FRAME lectro-ab1-t052-apos-soltura
+SPM AUDIT FRAME lectro-ab1-t058-apos-soltura
+SPM AUDIT FRAME lectro-ab1-t066-apos-soltura
+SPM AUDIT FRAME lectro-ab1-t078-apos-soltura
+SPM AUDIT FRAME lectro-ab1-t094-apos-soltura
+SPM AUDIT FRAME lectro-ab1-t114-apos-soltura
+SPM AUDIT FRAME lectro-ab1-t146-apos-soltura
+SPM AUDIT ENERGY lectro-ab1 before=100.0 minimum=0.0
+SPM AUDIT FIXTURE nebu-ab1 identidade=NEBU
+SPM AUDIT FRAME nebu-ab1-t025-antes
+SPM AUDIT CAST nebu-ab1 via canal Forge
+SPM AUDIT FRAME nebu-ab1-t031-pressionado
+SPM AUDIT FRAME nebu-ab1-t033-pressionado
+SPM AUDIT FRAME nebu-ab1-t036-pressionado
+SPM AUDIT FRAME nebu-ab1-t039-pressionado
+SPM AUDIT FRAME nebu-ab1-t041-pre-soltura
+SPM AUDIT FRAME nebu-ab1-t043-apos-soltura
+SPM AUDIT FRAME nebu-ab1-t045-apos-soltura
+SPM AUDIT FRAME nebu-ab1-t048-apos-soltura
+SPM AUDIT FRAME nebu-ab1-t052-apos-soltura
+SPM AUDIT FRAME nebu-ab1-t058-apos-soltura
+SPM AUDIT FRAME nebu-ab1-t066-apos-soltura
+SPM AUDIT FRAME nebu-ab1-t078-apos-soltura
+SPM AUDIT FRAME nebu-ab1-t094-apos-soltura
+SPM AUDIT FRAME nebu-ab1-t114-apos-soltura
+SPM AUDIT FRAME nebu-ab1-t146-apos-soltura
+SPM AUDIT ENERGY nebu-ab1 before=100.0 minimum=0.0
+SPM AUDIT FIXTURE nita-ab1 identidade=NITA
+SPM AUDIT FRAME nita-ab1-t025-antes
+SPM AUDIT CAST nita-ab1 via canal Forge
+SPM AUDIT FRAME nita-ab1-t031-pressionado
+SPM AUDIT FRAME nita-ab1-t033-pressionado
+SPM AUDIT FRAME nita-ab1-t036-pressionado
+SPM AUDIT FRAME nita-ab1-t039-pressionado
+SPM AUDIT FRAME nita-ab1-t061-pre-soltura
+SPM AUDIT FRAME nita-ab1-t063-apos-soltura
+SPM AUDIT FRAME nita-ab1-t065-apos-soltura
+SPM AUDIT FRAME nita-ab1-t068-apos-soltura
+SPM AUDIT FRAME nita-ab1-t072-apos-soltura
+SPM AUDIT FRAME nita-ab1-t078-apos-soltura
+SPM AUDIT FRAME nita-ab1-t086-apos-soltura
+SPM AUDIT FRAME nita-ab1-t098-apos-soltura
+SPM AUDIT FRAME nita-ab1-t114-apos-soltura
+SPM AUDIT FRAME nita-ab1-t134-apos-soltura
+SPM AUDIT FRAME nita-ab1-t166-apos-soltura
+SPM AUDIT ENERGY nita-ab1 before=100.0 minimum=0.0
+SPM AUDIT FIXTURE nowy-ab1 identidade=NOWY
+SPM AUDIT FRAME nowy-ab1-t025-antes
+SPM AUDIT CAST nowy-ab1 via canal Forge
+SPM AUDIT FRAME nowy-ab1-t031-pressionado
+SPM AUDIT FRAME nowy-ab1-t033-pressionado
+SPM AUDIT FRAME nowy-ab1-t036-pressionado
+SPM AUDIT FRAME nowy-ab1-t039-pressionado
+SPM AUDIT FRAME nowy-ab1-t041-pre-soltura
+SPM AUDIT FRAME nowy-ab1-t043-apos-soltura
+SPM AUDIT FRAME nowy-ab1-t045-apos-soltura
+SPM AUDIT FRAME nowy-ab1-t048-apos-soltura
+SPM AUDIT FRAME nowy-ab1-t052-apos-soltura
+SPM AUDIT FRAME nowy-ab1-t058-apos-soltura
+SPM AUDIT FRAME nowy-ab1-t066-apos-soltura
+SPM AUDIT FRAME nowy-ab1-t078-apos-soltura
+SPM AUDIT FRAME nowy-ab1-t094-apos-soltura
+SPM AUDIT FRAME nowy-ab1-t114-apos-soltura
+SPM AUDIT FRAME nowy-ab1-t146-apos-soltura
+SPM AUDIT ENERGY nowy-ab1 before=100.0 minimum=0.0
+SPM AUDIT FIXTURE ope-ab1 identidade=OPE
+SPM AUDIT FRAME ope-ab1-t025-antes
+SPM AUDIT CAST ope-ab1 via canal Forge
+SPM AUDIT FRAME ope-ab1-t031-pressionado
+SPM AUDIT FRAME ope-ab1-t033-pressionado
+SPM AUDIT FRAME ope-ab1-t036-pressionado
+SPM AUDIT FRAME ope-ab1-t039-pressionado
+SPM AUDIT FRAME ope-ab1-t041-pre-soltura
+SPM AUDIT FRAME ope-ab1-t043-apos-soltura
+SPM AUDIT FRAME ope-ab1-t045-apos-soltura
+SPM AUDIT FRAME ope-ab1-t048-apos-soltura
+SPM AUDIT FRAME ope-ab1-t052-apos-soltura
+SPM AUDIT FRAME ope-ab1-t058-apos-soltura
+SPM AUDIT FRAME ope-ab1-t066-apos-soltura
+SPM AUDIT FRAME ope-ab1-t078-apos-soltura
+SPM AUDIT FRAME ope-ab1-t094-apos-soltura
+SPM AUDIT FRAME ope-ab1-t114-apos-soltura
+SPM AUDIT ENERGY ope-ab1 before=100.0 minimum=2.0
+SPM AUDIT FRAME ope-ab1-t146-apos-soltura
+SPM AUDIT FIXTURE pyro-ab1 identidade=PYRO
+SPM AUDIT FRAME pyro-ab1-t025-antes
+SPM AUDIT CAST pyro-ab1 via canal Forge
+SPM AUDIT FRAME pyro-ab1-t031-pressionado
+SPM AUDIT FRAME pyro-ab1-t033-pressionado
+SPM AUDIT FRAME pyro-ab1-t036-pressionado
+SPM AUDIT FRAME pyro-ab1-t039-pressionado
+SPM AUDIT FRAME pyro-ab1-t041-pre-soltura
+SPM AUDIT FRAME pyro-ab1-t043-apos-soltura
+SPM AUDIT FRAME pyro-ab1-t045-apos-soltura
+SPM AUDIT FRAME pyro-ab1-t048-apos-soltura
+SPM AUDIT FRAME pyro-ab1-t052-apos-soltura
+SPM AUDIT FRAME pyro-ab1-t058-apos-soltura
+SPM AUDIT FRAME pyro-ab1-t066-apos-soltura
+SPM AUDIT FRAME pyro-ab1-t078-apos-soltura
+SPM AUDIT FRAME pyro-ab1-t094-apos-soltura
+SPM AUDIT FRAME pyro-ab1-t114-apos-soltura
+SPM AUDIT FRAME pyro-ab1-t146-apos-soltura
+SPM AUDIT ENERGY pyro-ab1 before=100.0 minimum=0.0
+SPM AUDIT FIXTURE sonna-ab1 identidade=SONNA
+SPM AUDIT FRAME sonna-ab1-t025-antes
+SPM AUDIT CAST sonna-ab1 via canal Forge
+SPM AUDIT FRAME sonna-ab1-t031-pressionado
+SPM AUDIT FRAME sonna-ab1-t033-pressionado
+SPM AUDIT FRAME sonna-ab1-t036-pressionado
+SPM AUDIT FRAME sonna-ab1-t039-pressionado
+SPM AUDIT FRAME sonna-ab1-t041-pre-soltura
+SPM AUDIT FRAME sonna-ab1-t043-apos-soltura
+SPM AUDIT FRAME sonna-ab1-t045-apos-soltura
+SPM AUDIT FRAME sonna-ab1-t048-apos-soltura
+SPM AUDIT FRAME sonna-ab1-t052-apos-soltura
+SPM AUDIT FRAME sonna-ab1-t058-apos-soltura
+SPM AUDIT FRAME sonna-ab1-t066-apos-soltura
+SPM AUDIT FRAME sonna-ab1-t078-apos-soltura
+SPM AUDIT FRAME sonna-ab1-t094-apos-soltura
+SPM AUDIT FRAME sonna-ab1-t114-apos-soltura
+SPM AUDIT FRAME sonna-ab1-t146-apos-soltura
+SPM AUDIT ENERGY sonna-ab1 before=100.0 minimum=13.0
+SPM AUDIT FIXTURE vita-ab1 identidade=VITA
+SPM AUDIT FRAME vita-ab1-t025-antes
+SPM AUDIT CAST vita-ab1 via canal Forge
+SPM AUDIT FRAME vita-ab1-t031-pressionado
+SPM AUDIT FRAME vita-ab1-t033-pressionado
+SPM AUDIT FRAME vita-ab1-t036-pressionado
+SPM AUDIT FRAME vita-ab1-t039-pressionado
+SPM AUDIT FRAME vita-ab1-t041-pre-soltura
+SPM AUDIT FRAME vita-ab1-t043-apos-soltura
+SPM AUDIT FRAME vita-ab1-t045-apos-soltura
+SPM AUDIT FRAME vita-ab1-t048-apos-soltura
+SPM AUDIT FRAME vita-ab1-t052-apos-soltura
+SPM AUDIT FRAME vita-ab1-t058-apos-soltura
+SPM AUDIT FRAME vita-ab1-t066-apos-soltura
+SPM AUDIT FRAME vita-ab1-t078-apos-soltura
+SPM AUDIT FRAME vita-ab1-t094-apos-soltura
+SPM AUDIT FRAME vita-ab1-t114-apos-soltura
+SPM AUDIT FRAME vita-ab1-t146-apos-soltura
+SPM AUDIT ENERGY vita-ab1 before=100.0 minimum=13.0
+SPM AUDIT FIXTURE zyra-ab1 identidade=ZYRA
+SPM AUDIT FRAME zyra-ab1-t025-antes
+SPM AUDIT CAST zyra-ab1 via canal Forge
+SPM AUDIT FRAME zyra-ab1-t031-pressionado
+SPM AUDIT FRAME zyra-ab1-t033-pressionado
+SPM AUDIT FRAME zyra-ab1-t036-pressionado
+SPM AUDIT FRAME zyra-ab1-t039-pressionado
+SPM AUDIT FRAME zyra-ab1-t041-pre-soltura
+SPM AUDIT FRAME zyra-ab1-t043-apos-soltura
+SPM AUDIT FRAME zyra-ab1-t045-apos-soltura
+SPM AUDIT FRAME zyra-ab1-t048-apos-soltura
+SPM AUDIT FRAME zyra-ab1-t052-apos-soltura
+SPM AUDIT FRAME zyra-ab1-t058-apos-soltura
+SPM AUDIT FRAME zyra-ab1-t066-apos-soltura
+SPM AUDIT FRAME zyra-ab1-t078-apos-soltura
+SPM AUDIT FRAME zyra-ab1-t094-apos-soltura
+SPM AUDIT FRAME zyra-ab1-t114-apos-soltura
+SPM AUDIT FRAME zyra-ab1-t146-apos-soltura
+SPM AUDIT ENERGY zyra-ab1 before=100.0 minimum=0.0
+SPM AUDIT FIXTURE goddy-ab4 identidade=GODDY
+SPM AUDIT FRAME goddy-ab4-t025-antes
+SPM AUDIT CAST goddy-ab4 via canal Forge
+SPM AUDIT FRAME goddy-ab4-t031-pressionado
+SPM AUDIT FRAME goddy-ab4-t033-pressionado
+SPM AUDIT FRAME goddy-ab4-t036-pressionado
+SPM AUDIT FRAME goddy-ab4-t039-pressionado
+SPM AUDIT FRAME goddy-ab4-t041-pre-soltura
+SPM AUDIT FRAME goddy-ab4-t043-apos-soltura
+SPM AUDIT FRAME goddy-ab4-t045-apos-soltura
+SPM AUDIT FRAME goddy-ab4-t048-apos-soltura
+SPM AUDIT FRAME goddy-ab4-t052-apos-soltura
+SPM AUDIT FRAME goddy-ab4-t058-apos-soltura
+SPM AUDIT FRAME goddy-ab4-t066-apos-soltura
+SPM AUDIT FRAME goddy-ab4-t078-apos-soltura
+SPM AUDIT FRAME goddy-ab4-t094-apos-soltura
+SPM AUDIT FRAME goddy-ab4-t114-apos-soltura
+SPM AUDIT FRAME goddy-ab4-t146-apos-soltura
+SPM AUDIT ENERGY goddy-ab4 before=100.0 minimum=40.0
+SPM AUDIT FIXTURE nebu-ab2 identidade=NEBU
+SPM AUDIT FRAME nebu-ab2-t025-antes
+SPM AUDIT CAST nebu-ab2 via canal Forge
+SPM AUDIT FRAME nebu-ab2-t031-pressionado
+SPM AUDIT FRAME nebu-ab2-t033-pressionado
+SPM AUDIT FRAME nebu-ab2-t036-pressionado
+SPM AUDIT FRAME nebu-ab2-t039-pressionado
+SPM AUDIT FRAME nebu-ab2-t041-pre-soltura
+SPM AUDIT FRAME nebu-ab2-t043-apos-soltura
+SPM AUDIT FRAME nebu-ab2-t045-apos-soltura
+SPM AUDIT FRAME nebu-ab2-t048-apos-soltura
+SPM AUDIT FRAME nebu-ab2-t052-apos-soltura
+SPM AUDIT FRAME nebu-ab2-t058-apos-soltura
+SPM AUDIT FRAME nebu-ab2-t066-apos-soltura
+SPM AUDIT FRAME nebu-ab2-t078-apos-soltura
+SPM AUDIT FRAME nebu-ab2-t094-apos-soltura
+SPM AUDIT FRAME nebu-ab2-t114-apos-soltura
+SPM AUDIT FRAME nebu-ab2-t146-apos-soltura
+SPM AUDIT ENERGY nebu-ab2 before=100.0 minimum=0.0
+SPM AUDIT FIXTURE nita-ab2 identidade=NITA
+SPM AUDIT FRAME nita-ab2-t025-antes
+SPM AUDIT CAST nita-ab2 via canal Forge
+SPM AUDIT FRAME nita-ab2-t031-pressionado
+SPM AUDIT FRAME nita-ab2-t033-pressionado
+SPM AUDIT FRAME nita-ab2-t036-pressionado
+SPM AUDIT FRAME nita-ab2-t039-pressionado
+SPM AUDIT FRAME nita-ab2-t061-pre-soltura
+SPM AUDIT FRAME nita-ab2-t063-apos-soltura
+SPM AUDIT FRAME nita-ab2-t065-apos-soltura
+SPM AUDIT FRAME nita-ab2-t068-apos-soltura
+SPM AUDIT FRAME nita-ab2-t072-apos-soltura
+SPM AUDIT FRAME nita-ab2-t078-apos-soltura
+SPM AUDIT FRAME nita-ab2-t086-apos-soltura
+SPM AUDIT FRAME nita-ab2-t098-apos-soltura
+SPM AUDIT FRAME nita-ab2-t114-apos-soltura
+SPM AUDIT FRAME nita-ab2-t134-apos-soltura
+SPM AUDIT ENERGY nita-ab2 before=100.0 minimum=0.0
+SPM AUDIT FRAME nita-ab2-t166-apos-soltura
+SPM AUDIT FIXTURE nita-ab6 identidade=NITA
+SPM AUDIT FRAME nita-ab6-t025-antes
+SPM AUDIT CAST nita-ab6 via canal Forge
+SPM AUDIT FRAME nita-ab6-t031-pressionado
+SPM AUDIT FRAME nita-ab6-t033-pressionado
+SPM AUDIT FRAME nita-ab6-t036-pressionado
+SPM AUDIT FRAME nita-ab6-t039-pressionado
+SPM AUDIT FRAME nita-ab6-t041-pre-soltura
+SPM AUDIT FRAME nita-ab6-t043-apos-soltura
+SPM AUDIT FRAME nita-ab6-t045-apos-soltura
+SPM AUDIT FRAME nita-ab6-t048-apos-soltura
+SPM AUDIT FRAME nita-ab6-t052-apos-soltura
+SPM AUDIT FRAME nita-ab6-t058-apos-soltura
+SPM AUDIT FRAME nita-ab6-t066-apos-soltura
+SPM AUDIT FRAME nita-ab6-t078-apos-soltura
+SPM AUDIT FRAME nita-ab6-t094-apos-soltura
+SPM AUDIT FRAME nita-ab6-t114-apos-soltura
+SPM AUDIT FRAME nita-ab6-t146-apos-soltura
+SPM AUDIT ENERGY nita-ab6 before=100.0 minimum=0.0
+SPM AUDIT FIXTURE ope-ab2 identidade=OPE
+SPM AUDIT FRAME ope-ab2-t025-antes
+SPM AUDIT CAST ope-ab2 via canal Forge
+SPM AUDIT FRAME ope-ab2-t031-pressionado
+SPM AUDIT FRAME ope-ab2-t033-pressionado
+SPM AUDIT FRAME ope-ab2-t036-pressionado
+SPM AUDIT FRAME ope-ab2-t039-pressionado
+SPM AUDIT FRAME ope-ab2-t041-pre-soltura
+SPM AUDIT FRAME ope-ab2-t043-apos-soltura
+SPM AUDIT FRAME ope-ab2-t045-apos-soltura
+SPM AUDIT FRAME ope-ab2-t048-apos-soltura
+SPM AUDIT FRAME ope-ab2-t052-apos-soltura
+SPM AUDIT FRAME ope-ab2-t058-apos-soltura
+SPM AUDIT FRAME ope-ab2-t066-apos-soltura
+SPM AUDIT FRAME ope-ab2-t078-apos-soltura
+SPM AUDIT FRAME ope-ab2-t094-apos-soltura
+SPM AUDIT FRAME ope-ab2-t114-apos-soltura
+SPM AUDIT FRAME ope-ab2-t146-apos-soltura
+SPM AUDIT ENERGY ope-ab2 before=100.0 minimum=38.0
+SPM AUDIT FIXTURE pyro-ab2 identidade=PYRO
+SPM AUDIT FRAME pyro-ab2-t025-antes
+SPM AUDIT CAST pyro-ab2 via canal Forge
+SPM AUDIT FRAME pyro-ab2-t031-pressionado
+SPM AUDIT FRAME pyro-ab2-t033-pressionado
+SPM AUDIT FRAME pyro-ab2-t036-pressionado
+SPM AUDIT FRAME pyro-ab2-t039-pressionado
+SPM AUDIT FRAME pyro-ab2-t041-pre-soltura
+SPM AUDIT FRAME pyro-ab2-t043-apos-soltura
+SPM AUDIT FRAME pyro-ab2-t045-apos-soltura
+SPM AUDIT FRAME pyro-ab2-t048-apos-soltura
+SPM AUDIT FRAME pyro-ab2-t052-apos-soltura
+SPM AUDIT FRAME pyro-ab2-t058-apos-soltura
+SPM AUDIT FRAME pyro-ab2-t066-apos-soltura
+SPM AUDIT FRAME pyro-ab2-t078-apos-soltura
+SPM AUDIT FRAME pyro-ab2-t094-apos-soltura
+SPM AUDIT FRAME pyro-ab2-t114-apos-soltura
+SPM AUDIT FRAME pyro-ab2-t146-apos-soltura
+SPM AUDIT ENERGY pyro-ab2 before=100.0 minimum=0.0
+SPM AUDIT FIXTURE sonna-ab4 identidade=SONNA
+SPM AUDIT FRAME sonna-ab4-t025-antes
+SPM AUDIT CAST sonna-ab4 via canal Forge
+SPM AUDIT FRAME sonna-ab4-t031-pressionado
+SPM AUDIT FRAME sonna-ab4-t033-pressionado
+SPM AUDIT FRAME sonna-ab4-t036-pressionado
+SPM AUDIT FRAME sonna-ab4-t039-pressionado
+SPM AUDIT FRAME sonna-ab4-t041-pre-soltura
+SPM AUDIT FRAME sonna-ab4-t043-apos-soltura
+SPM AUDIT FRAME sonna-ab4-t045-apos-soltura
+SPM AUDIT FRAME sonna-ab4-t048-apos-soltura
+SPM AUDIT FRAME sonna-ab4-t052-apos-soltura
+SPM AUDIT FRAME sonna-ab4-t058-apos-soltura
+SPM AUDIT FRAME sonna-ab4-t066-apos-soltura
+SPM AUDIT FRAME sonna-ab4-t078-apos-soltura
+SPM AUDIT FRAME sonna-ab4-t094-apos-soltura
+SPM AUDIT FRAME sonna-ab4-t114-apos-soltura
+SPM AUDIT FRAME sonna-ab4-t146-apos-soltura
+SPM AUDIT ENERGY sonna-ab4 before=100.0 minimum=8.0
+SPM AUDIT FIXTURE zyra-ab4 identidade=ZYRA
+SPM AUDIT FRAME zyra-ab4-t025-antes
+SPM AUDIT CAST zyra-ab4 via canal Forge
+SPM AUDIT FRAME zyra-ab4-t031-pressionado
+SPM AUDIT FRAME zyra-ab4-t033-pressionado
+SPM AUDIT FRAME zyra-ab4-t036-pressionado
+SPM AUDIT FRAME zyra-ab4-t039-pressionado
+SPM AUDIT FRAME zyra-ab4-t041-pre-soltura
+SPM AUDIT FRAME zyra-ab4-t043-apos-soltura
+SPM AUDIT FRAME zyra-ab4-t045-apos-soltura
+SPM AUDIT FRAME zyra-ab4-t048-apos-soltura
+SPM AUDIT FRAME zyra-ab4-t052-apos-soltura
+SPM AUDIT FRAME zyra-ab4-t058-apos-soltura
+SPM AUDIT FRAME zyra-ab4-t066-apos-soltura
+SPM AUDIT FRAME zyra-ab4-t078-apos-soltura
+SPM AUDIT FRAME zyra-ab4-t094-apos-soltura
+SPM AUDIT FRAME zyra-ab4-t114-apos-soltura
+SPM AUDIT FRAME zyra-ab4-t146-apos-soltura
+SPM AUDIT ENERGY zyra-ab4 before=100.0 minimum=0.0
+SPM AUDIT PASS suite
+SPM AUDIT OBS atsu-ab1 pixels centrais alterados durante entrada e depois da soltura 3182/18500 3207/18500 3343/18500 6432/18500
+SPM AUDIT OBS darky-ab1 pixels centrais alterados durante entrada e depois da soltura 12379/18500 12367/18500 4680/18500 7705/18500
+SPM AUDIT OBS goddy-ab1 pixels centrais alterados durante entrada e depois da soltura 10489/18500 3791/18500 2690/18500 2550/18500
+SPM AUDIT OBS goddy-ab4 pixels centrais alterados durante entrada e depois da soltura 16116/18500 17192/18500 12979/18500 8265/18500
+SPM AUDIT OBS lectro-ab1 pixels centrais alterados durante entrada e depois da soltura 15344/18500 15529/18500 18319/18500 15777/18500
+SPM AUDIT OBS nebu-ab1 pixels centrais alterados durante entrada e depois da soltura 16310/18500 17856/18500 16709/18500 15025/18500
+SPM AUDIT OBS nebu-ab2 pixels centrais alterados durante entrada e depois da soltura 18453/18500 18235/18500 17865/18500 11719/18500
+SPM AUDIT OBS nita-ab1 pixels centrais alterados durante entrada e depois da soltura 12489/18500 16663/18500 15227/18500 3077/18500
+SPM AUDIT OBS nita-ab2 pixels centrais alterados durante entrada e depois da soltura 16952/18500 17670/18500 17119/18500 12039/18500
+SPM AUDIT OBS nita-ab6 pixels centrais alterados durante entrada e depois da soltura 12814/18500 17532/18500 15234/18500 15900/18500
+SPM AUDIT OBS nowy-ab1 pixels centrais alterados durante entrada e depois da soltura 13325/18500 16341/18500 9315/18500 2707/18500
+SPM AUDIT OBS ope-ab1 pixels centrais alterados durante entrada e depois da soltura 14015/18500 14712/18500 17497/18500 10790/18500
+SPM AUDIT OBS ope-ab2 pixels centrais alterados durante entrada e depois da soltura 2816/18500 3051/18500 4532/18500 9464/18500
+SPM AUDIT OBS pyro-ab1 pixels centrais alterados durante entrada e depois da soltura 15103/18500 15822/18500 17440/18500 13678/18500
+SPM AUDIT OBS pyro-ab2 pixels centrais alterados durante entrada e depois da soltura 13573/18500 12756/18500 12019/18500 11586/18500
+SPM AUDIT OBS sonna-ab1 pixels centrais alterados durante entrada e depois da soltura 14231/18500 14112/18500 12834/18500 12810/18500
+SPM AUDIT OBS sonna-ab4 pixels centrais alterados durante entrada e depois da soltura 16257/18500 16461/18500 17045/18500 15196/18500
+SPM AUDIT OBS vita-ab1 pixels centrais alterados durante entrada e depois da soltura 6666/18500 8175/18500 9233/18500 7579/18500
+SPM AUDIT OBS zyra-ab1 pixels centrais alterados durante entrada e depois da soltura 16682/18500 16759/18500 16776/18500 9465/18500
+SPM AUDIT OBS zyra-ab4 pixels centrais alterados durante entrada e depois da soltura 14491/18500 16065/18500 17097/18500 11612/18500
+SPM AUDIT OBS cases=20 com redução de energia=20
+Capturas PNG encontradas: 320

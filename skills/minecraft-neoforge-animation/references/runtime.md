@@ -1,0 +1,23 @@
+# Animação no runtime
+
+## Rotas em Minecraft Java 1.21.1
+
+- **Entidade vanilla ou nativa.** Registre o renderer e a layer no barramento do mod e no cliente físico. Reinicie a pose de base antes de aplicar clipes cumulativos. Use estado por entidade e interpole o relógio do render.
+- **GeckoLib 4.** Mantenha o cache por instância, um `GeoModel` com recursos no namespace e um `AnimationController` que volte a idle após a ação. Para uma ação iniciada pelo servidor, use um clipe acionável com `triggerableAnim` e `triggerAnim`. O laboratório usa os caminhos `geo/`, `animations/` e `textures/entity/`. A camada `AutoGlowingGeoLayer` usa uma textura `_glowmask.png` de tamanho igual ao da base.
+- **PAL.** Registre a fábrica por jogador via `FMLClientSetupEvent#enqueueWork`. Use um controlador com prioridade explícita e `ResourceLocation` do clipe. Os arquivos ficam em `assets/<modid>/player_animations/`. A versão PAL recebe o ID interno do clipe. Confira se um mod antigo usa PlayerAnimator e o contrato antigo antes de migrar. Teste o modelo clássico e o slim.
+
+## Trilha, temporização e interrupção
+
+1. Faça a matriz do efeito em ticks. Um gesto pode começar em 0, abrir a leitura visual em 4, atingir em 8 e liberar a camada em 20. A pista de impacto dispara uma vez ao cruzar o tick, inclusive quando a atualização pula um tick.
+2. Para trilha na mão, amostre a transformação do osso renderizado quando a camada roda. Guarde posições em mundo, tempo e largura. Envie vértices relativos à câmera somente na etapa de desenho. A primeira pessoa precisa de uma rota de apresentação própria ou uma apresentação de mundo que não cruze a câmera.
+3. Para multiplayer, sincronize uma instância visual com ID de ação, ID de execução, UUID do ator, tick inicial e parâmetros visuais mínimos. Consuma nos clientes que acompanham o ator. Para uma ação curta, inicie na idade corrente e reproduza uma pista atrasada apenas dentro de uma tolerância explícita, como três ticks. Ignore a execução expirada. Se a fase precisar ser visível a quem começar a rastrear no meio da ação, replique estado e tick inicial no pareamento. Para um projétil longo, considere também as pessoas próximas do destino. Limpe estado após morte, desaparecimento, desconexão ou troca de mundo.
+4. Ao cancelar, libere a camada do jogador e invalide o histórico da trilha. Ao reiniciar, use ID de execução novo. Use callbacks de som e partículas como pistas cosméticas e mantenha a lógica de acerto no servidor.
+
+Para um gesto colossal, reserve chaves claras para preparação, lançamento, sustentação e volta à pose base. No Eclipse de Quartzo, o clipe de 144 ticks solta o núcleo no tick 22, sustenta a silhueta no impacto do tick 42 e libera a pose até o tick 105. A íris no mundo continua até o tick 144. Em um cliente automatizado, capture em terceira pessoa na fase sustentada e em primeira pessoa no mesmo cenário. Teste a recarga e a mudança de dimensão antes de disparar a habilidade novamente.
+
+Verifique o log de recursos, a pose no jogo e a reprodução de outro jogador em servidor dedicado. Para animar a mão local ou o item em primeira pessoa, confira a configuração de primeira pessoa do PAL e o render do item nessa câmera. Teste o VFX de mundo de forma independente, pois a camada comum do jogador pode ficar fora do render do dono. Se o laboratório deste projeto estiver disponível, consulte `lab-portable/art/automaton.bbmodel`, `lab-portable/art/player_poses.bbmodel` e o roteiro em `lab-portable/README.md`. [PAL e controladores](https://docs.zigythebird.com/pal/gettingstarted/how_to_play_animations/) · [Primeira pessoa no PAL](https://docs.zigythebird.com/pal/features/first_person/) · [Rede do NeoForge](https://docs.neoforged.net/docs/1.21.1/networking/)
+
+No PAL 1.1.6, para clipes de arma que usam `THIRD_PERSON_MODEL` em primeira pessoa, habilite `setFirstPersonFollowsCamera(true)` no controlador do clipe quando a arma precisar acompanhar a mira. O PAL aplica a compensação só na passagem da câmera local. O tronco continua a orientar a pose externa. Reconfira também o caso em que a mira vira e volta durante a carga. O render do rastro local deve amostrar a empunhadura após a compensação, na mesma matriz que o item usa.
+
+Para compartilhar um clipe de arma entre destros e canhotos, grave o lado dominante no início da execução e sincronize esse dado com os observadores. O `MirrorModifier` do controlador troca os ossos e reflete a pose. A configuração de primeira pessoa explicita a visibilidade do item dominante. A camada da lâmina usa `translateToHand` e o `ItemDisplayContext` do mesmo lado. Use o sinal lateral em todas as camadas do corte, inclusive na máscara de bloom. Mantenha o contato confirmado no ponto de mundo recebido.
+

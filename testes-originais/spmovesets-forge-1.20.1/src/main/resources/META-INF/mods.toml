@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MIT"
+
+[[mods]]
+modId="spm_audit"
+version="1.0.0"
+displayName="SPMovesets 1.20.1 Visual Audit"
+
+[[dependencies.spm_audit]]
+modId="spmovesets"
+mandatory=true
+versionRange="[2.0-SU]"
+ordering="AFTER"
+side="CLIENT"

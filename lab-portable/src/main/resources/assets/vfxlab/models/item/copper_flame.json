@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "neoforge:item_layers",
+  "textures": {
+    "layer0": "vfxlab:item/copper_blade",
+    "layer1": "vfxlab:item/copper_flame"
+  },
+  "render_types": {
+    "minecraft:cutout": [
+      0
+    ],
+    "vfxlab:copper_unlit": [
+      1
+    ]
+  },
+  "neoforge_data": {
+    "layers": {
+      "1": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "vfxlab:quenched": 1
+      },
+      "model": "vfxlab:item/copper_blade"
+    }
+  ]
+}

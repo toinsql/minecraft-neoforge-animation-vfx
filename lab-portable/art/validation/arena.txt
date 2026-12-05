@@ -1,0 +1,11 @@
+Arena de desenvolvimento local.
+server-ip=127.0.0.1
+server-port=25577
+gamemode=creative
+force-gamemode=true
+difficulty=peaceful
+pvp=false
+spawn-monsters=false
+spawn-animals=false
+VFX safe arena ready: Creative, Peaceful, spawn=0, -54, -8, lanes=quartz,moss,wall
+VFX arena joined: QuartzTester mode=creative position=0.5 -54 -7.5

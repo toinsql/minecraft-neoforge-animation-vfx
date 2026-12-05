@@ -1,0 +1,10 @@
+SHINE AUDIT PASS bloom ligado/desligado pixelsAlterados=14182
+SHINE AUDIT OBS water cena com master toggle pixelsAlterados=162122
+SHINE AUDIT PASS chuva leve iniciou, renderizou e dissipou intensidade=1.0
+SHINE AUDIT PASS dimensões Overworld, Nether e End intensidadeNether=1.0
+SHINE AUDIT OBS olhos de Enderman com duas condições de iluminação
+SHINE AUDIT PASS suite
+SHINE AUDIT OBS bloom painel pixels com aumento acima de 15 0/6400
+SHINE AUDIT OBS bloom fonte-esquerda pixels com aumento acima de 15 4457/8925
+SHINE AUDIT OBS bloom fonte-direita pixels com aumento acima de 15 4921/9240
+Capturas PNG encontradas: 10

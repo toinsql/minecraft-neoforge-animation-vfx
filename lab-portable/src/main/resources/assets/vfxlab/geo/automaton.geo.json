@@ -1,0 +1,155 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.vfxlab.automaton",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2.5,
+        "visible_bounds_height": 2.5,
+        "visible_bounds_offset": [
+          0,
+          0.8,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                1,
+                -4
+              ],
+              "size": [
+                10,
+                3,
+                8
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            }
+          ]
+        },
+        {
+          "name": "carapace",
+          "pivot": [
+            0,
+            12,
+            0
+          ],
+          "parent": "root",
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                5,
+                -3
+              ],
+              "size": [
+                10,
+                11,
+                6
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "lens",
+          "pivot": [
+            0,
+            12,
+            -4
+          ],
+          "parent": "carapace",
+          "cubes": [
+            {
+              "origin": [
+                -2,
+                10,
+                -5
+              ],
+              "size": [
+                4,
+                4,
+                2
+              ],
+              "uv": [
+                37,
+                21
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fin_l",
+          "pivot": [
+            5,
+            12,
+            0
+          ],
+          "parent": "carapace",
+          "cubes": [
+            {
+              "origin": [
+                5,
+                9,
+                -2
+              ],
+              "size": [
+                2,
+                7,
+                4
+              ],
+              "uv": [
+                37,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fin_r",
+          "pivot": [
+            -5,
+            12,
+            0
+          ],
+          "parent": "carapace",
+          "cubes": [
+            {
+              "origin": [
+                -7,
+                9,
+                -2
+              ],
+              "size": [
+                2,
+                7,
+                4
+              ],
+              "uv": [
+                50,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

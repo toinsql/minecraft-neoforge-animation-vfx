@@ -1,0 +1,32 @@
+[
+  {
+    "source": "Punchy",
+    "animationJson": 4,
+    "clips": 239,
+    "animationClasses": 61
+  },
+  {
+    "source": "PunchyMoves",
+    "animationJson": 0,
+    "clips": 0,
+    "animationClasses": 129
+  },
+  {
+    "source": "FluidFoolish",
+    "animationJson": 40,
+    "clips": 268,
+    "animationClasses": 0
+  },
+  {
+    "source": "SPMovesets",
+    "animationJson": 361,
+    "clips": 805,
+    "animationClasses": 0
+  },
+  {
+    "source": "Shine",
+    "animationJson": 0,
+    "clips": 0,
+    "animationClasses": 0
+  }
+]

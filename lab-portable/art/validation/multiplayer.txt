@@ -1,0 +1,2 @@
+pulse 2eb535b9-5dfa-4411-b35e-0015b1303fc7 · exatamente um impacto em cada cliente
+field 13d80fd8-7cf1-4960-8bc3-746cdb94db69 · exatamente um impacto em cada cliente

@@ -1,0 +1,6 @@
+{
+  "item.vfxlab.copper_flame": "Espada da Forja de Cobre",
+  "item.vfxlab.storm_heart": "Coração da Tempestade",
+  "entity.vfxlab.automaton": "Autômato de Quartzo",
+  "commands.vfxlab.automaton": "Autômato criado. Execute vfxlab automaton como ele para ativá-lo."
+}

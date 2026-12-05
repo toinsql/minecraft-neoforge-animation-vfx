@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="vfxlab"
+version="1.0.0"
+displayName="Laboratório de VFX"
+description='''Demonstrações originais de animação e efeitos visuais para NeoForge 1.21.1.'''
+
+[[dependencies.vfxlab]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.vfxlab]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.267,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.vfxlab]]
+modId="geckolib"
+type="required"
+versionRange="[4.9.5,5)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.vfxlab]]
+modId="player_animation_library"
+type="required"
+versionRange="[1.1.6,2)"
+ordering="AFTER"
+side="CLIENT"
+

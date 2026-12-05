@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Vocabulário de VFX, prompts e referências para Minecraft NeoForge 1.21.1.">
+  <title>Atlas VFX · Minecraft</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="atlas.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#">Atlas<span>VFX</span></a>
+      <nav aria-label="Seções">
+        <a href="#catalogo">Vocabulário</a>
+        <a href="#guia-prompts">Guia de prompts</a>
+        <a href="../referencias-visuais/codigo/INDEX.md">Receitas de código</a>
+        <a href="#briefing">Compositor <span id="cartCount" aria-label="termos selecionados">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">MINECRAFT JAVA <span>·</span> NEOFORGE 1.21.1</p>
+        <h1 id="title">Atlas<br><em>de VFX</em></h1>
+        <p>Palavras-chave para criar efeitos com direção visual, posicionamento e arquitetura. Baseadas no estudo de SPMovesets, Shine e no laboratório NeoForge.</p>
+        <div class="hero-actions"><a class="button primary" href="#catalogo">Explorar vocabulário</a><a href="#guia-prompts">Aprender a escrever um prompt</a></div>
+      </div>
+      <figure class="hero-art">
+        <img src="../referencias-visuais/laboratorio/eclipse-bloom.png" alt="Eclipse de Quartzo renderizado no Minecraft com brilho ciano e anéis violeta">
+        <figcaption>Eclipse de Quartzo <span>·</span> Cena do laboratório</figcaption>
+      </figure>
+    </section>
+    <section class="syntax" aria-labelledby="syntaxTitle">
+      <h2 id="syntaxTitle">Como escrever</h2>
+      <div><code>VFX: slash.nebu + luz.bloom-shine</code><p>Use <code>+</code> para combinar termos. Acrescente a ação, o material e a escala desejados. O texto do seu pedido ajusta os valores-base.</p></div>
+    </section>
+    <section id="guia-prompts" class="prompt-guide" aria-labelledby="guideTitle">
+      <div class="section-title"><h2 id="guideTitle">Guia de prompts</h2></div>
+      <p>Uma frase já serve para começar. Diga o que quer ver e em qual situação. Acrescente referências ou limites quando eles fizerem diferença para você.</p>
+      <div class="guide-grid">
+        <article class="block">
+          <h3>Como a skill lê o pedido</h3>
+          <ol>
+            <li>Identifica a entrega e o gatilho. Pode ser um ataque, um HUD, uma textura, um mob ou um efeito que acontece no mundo.</li>
+            <li>Segue os detalhes que você escreveu. Se pedir âmbar com <code>slash.nebu</code>, ela usa o ritmo e o recorte do corte de Nebu com a sua paleta âmbar.</li>
+            <li>Encontra termos do Atlas pelo sentido do texto. “Um brilho suave nos olhos do mob” aponta para <a href="#luz.olhos-mob">luz.olhos-mob</a>. A linha <code>VFX:</code> é um atalho opcional.</li>
+            <li>Quando você pede a criação, a skill adapta a frase internamente e implementa em seguida. Ela escolhe as decisões em aberto, como duração e escala, e confere primeiro o trecho mais difícil de ler em jogo.</li>
+          </ol>
+        </article>
+        <article class="block">
+          <h3>Como dar direção visual</h3>
+          <ul>
+            <li><strong>Âncora.</strong> Diga se nasce na ponta da arma, no chão, no alvo ou no canto da tela.</li>
+            <li><strong>Ritmo.</strong> Descreva o que muda na preparação, no contato e na saída. “As placas se soltam uma a uma” orienta melhor que “animação épica”.</li>
+            <li><strong>Material e leitura.</strong> Dê uma paleta, um recorte e a vista mais importante. Exemplo de leitura desejada: cobre escuro com fissuras quentes, mira livre perto e casca legível de longe.</li>
+            <li><strong>Prova.</strong> Se quiser verificar o resultado, indique quais momentos, câmeras ou estados devem ser comparados em jogo.</li>
+          </ul>
+        </article>
+      </div>
+      <h3>Use a referência para apontar um detalhe</h3>
+      <p>Anexe uma imagem ou indique o nome da habilidade, um quadro ou o tempo do vídeo. Diga o que observar. Duas vistas da mesma fase ajudam a separar a silhueta de mundo dos detalhes que só aparecem perto.</p>
+      <div class="guide-grid guide-images">
+        <figure class="block">
+          <a href="#slash.nebu"><img loading="lazy" src="../referencias-visuais/combate/nebu-perto-02-ativo.png" alt="Cortes diagonais de Nebu no SPMovesets"></a>
+          <figcaption><strong>Nebu, SPMovesets.</strong> “Use o fio claro e a cauda em camadas. Comece o corte na lâmina e deixe a cauda se apagar depois do impacto.”</figcaption>
+        </figure>
+        <figure class="block">
+          <a href="#luz.bloom-shine"><img loading="lazy" src="../referencias-visuais/mundo/0001_02-bloom-on.png" alt="Cena do Shine com halo em luzes do cenário"></a>
+          <figcaption><strong>Shine.</strong> “Use o halo concentrado nas superfícies emissivas. Preserve a pintura da pedra.” <a href="../referencias-visuais/mundo/0000_01-bloom-off.png">Veja a mesma cena sem bloom.</a></figcaption>
+        </figure>
+      </div>
+      <article class="block">
+        <div class="block-title"><h3>Peça à skill para adaptar seu prompt</h3><button type="button" class="copy" data-copy="guideAdapt">Copiar</button></div>
+        <p>Cole seu rascunho no chat com a skill de VFX. Ela devolve uma versão pronta para copiar, com as suas escolhas e os detalhes que ajudam a construir o efeito.</p>
+        <pre id="guideAdapt">Use a skill minecraft-neoforge-vfx para adaptar o pedido abaixo. Preserve minhas escolhas e restrições. Use termos do Atlas quando ajudarem. Entregue o prompt pronto para copiar.
+Meu pedido: [cole aqui seu texto]</pre>
+      </article>
+      <h3>Prompts para copiar</h3>
+      <div class="guide-grid">
+        <article class="block">
+          <div class="block-title"><h4>Uma frase para delegar a direção</h4><button type="button" class="copy" data-copy="guideShort">Copiar</button></div>
+          <pre id="guideShort">faz uma magia de gravidade absurda, com cara de Minecraft</pre>
+          <p>A Ruína Orbital traduz essa frase em detritos facetados que convergem, uma inversão que os repele e um núcleo escuro com luz concentrada no contorno. <a href="../referencias-visuais/codigo/gravidade-e-replay.md">Veja as fases e as decisões da primeira prova.</a></p>
+        </article>
+        <article class="block">
+          <div class="block-title"><h4>Combate com referências e HUD</h4><button type="button" class="copy" data-copy="guideCombat">Copiar</button></div>
+          <pre id="guideCombat">Crie um martelo de basalto com três golpes. O primeiro racha o chão, o segundo ergue placas e o terceiro fecha uma abóbada e solta uma onda rasante. Use a montagem por setores de Goddy e o brilho localizado do Shine. Pinte os pictogramas do HUD e deixe a mira livre. Confira a pose em perfil, o impacto em primeira pessoa e a casca de longe.
+VFX: cast.dominio-goddy + luz.bloom-shine + hud.combo-pulsos</pre>
+        </article>
+        <article class="block">
+          <div class="block-title"><h4>Efeito em um mob</h4><button type="button" class="copy" data-copy="guideMob">Copiar</button></div>
+          <pre id="guideMob">Faça os olhos de uma aranha de caverna brilharem em âmbar quando ela detectar o jogador. O brilho segue a cabeça e diminui quando ela perde o alvo. Confira no escuro e do outro lado de uma parede.</pre>
+        </article>
+        <article class="block">
+          <div class="block-title"><h4>Molde para preencher</h4><button type="button" class="copy" data-copy="guideTemplate">Copiar</button></div>
+          <pre id="guideTemplate">Crie [entrega] para [ação ou gatilho]. O efeito nasce em [âncora] e passa por [fases]. Da referência [imagem, habilidade ou vídeo], use [detalhe observável]. Aplique [material ou paleta]. Em [vista ou condição], preserve [prioridade]. Confira [resultado em jogo].</pre>
+        </article>
+      </div>
+      <h3>Como pedir uma prova específica</h3>
+      <ul>
+        <li><strong>Combate.</strong> “Mostre o antes e o depois do impacto em primeira pessoa e de longe. Gire a mira e tente interromper a carga.”</li>
+        <li><strong>Ambiente.</strong> “Mostre a chuva virando vapor no chão a céu aberto. Compare a mesma cena desligada e também sob um teto.” <a href="../referencias-visuais/codigo/vapor-de-chuva.md">Veja o ensaio de vapor da chuva.</a></li>
+        <li><strong>HUD.</strong> “Mostre como identificar o momento certo de soltar a magia no céu claro e na caverna, em duas escalas de interface.”</li>
+      </ul>
+      <p><a href="#catalogo">Encontrar referências no vocabulário</a> · <a href="#briefing">Combinar termos no compositor</a></p>
+    </section>
+    <section id="catalogo" class="catalog" aria-labelledby="catalogTitle">
+      <div class="section-title"><h2 id="catalogTitle">Vocabulário</h2><span id="total"></span></div>
+      <div class="catalog-grid">
+        <aside aria-label="Encontrar um termo">
+          <label for="search">Buscar termo</label>
+          <input id="search" type="search" placeholder="Ex.: slash, brilho, água">
+          <label for="category">Categoria</label>
+          <select id="category"><option value="">Todas as categorias</option></select>
+          <p id="resultCount" class="muted" aria-live="polite"></p>
+          <ul id="termList"></ul>
+        </aside>
+        <article id="detail" aria-labelledby="termTitle">
+          <div class="detail-head">
+            <p id="termCode" class="term-code"></p>
+            <h3 id="termTitle"></h3>
+            <p id="termVisual"></p>
+            <button type="button" id="addTerm" class="button primary">Adicionar ao briefing</button>
+          </div>
+          <div id="termImages" class="image-grid"></div>
+          <dl id="termSpecs"></dl>
+          <div class="block">
+            <div class="block-title"><h4>Prompt de implementação</h4><button type="button" class="copy" data-copy="basePrompt">Copiar</button></div>
+            <pre id="basePrompt"></pre>
+          </div>
+          <div class="block">
+            <div class="block-title"><h4>Prompt para arte ou modelo</h4><button type="button" class="copy" data-copy="artPrompt">Copiar</button></div>
+            <pre id="artPrompt"></pre>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="briefing" class="briefing" aria-labelledby="briefTitle">
+      <div class="section-title"><h2 id="briefTitle">Compositor</h2></div>
+      <div class="brief-grid">
+        <div>
+          <p class="field-label">Usar um exemplo</p>
+          <div class="presets">
+            <button type="button" data-preset="sword">Espada e combo</button>
+            <button type="button" data-preset="marsh">Brejo noturno</button>
+            <button type="button" data-preset="eyes">Sentinela de quartzo</button>
+            <button type="button" data-preset="eclipse">Eclipse colossal</button>
+          </div>
+          <label for="intent">O que você quer criar?</label>
+          <textarea id="intent" rows="4" placeholder="Ex.: espada de cobre com dois cortes, âmbar e ciano, impacto a até 4 blocos"></textarea>
+          <div class="block-title"><span>Termos no briefing</span><button type="button" class="copy" id="clearTerms">Limpar</button></div>
+          <ul id="selectedTerms"></ul>
+        </div>
+        <div class="block output">
+          <div class="block-title"><h3>Prompt combinado</h3><button type="button" class="copy" data-copy="combinedPrompt">Copiar</button></div>
+          <pre id="combinedPrompt"></pre>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <a href="../referencias-visuais/INDEX.md">Índice da galeria local</a>
+      <a href="../.agents/skills/minecraft-neoforge-vfx/references/prompts-combate-minecraft.md">Prompts-base de texturas de combate</a>
+      <span>Atlas VFX · NeoForge 1.21.1</span>
+    </footer>
+  </main>
+  <p id="status" class="status" role="status" hidden></p>
+  <noscript><p class="wrap">Ative JavaScript para pesquisar e montar prompts no atlas.</p></noscript>
+</body>
+</html>

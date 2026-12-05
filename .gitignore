@@ -1,0 +1,11 @@
+.cache/
+.publish-git/
+lab
+lab/**
+.agents/skills/
+*.log
+**/.gradle/
+**/build/
+**/run/
+audit/runtime/
+testes-originais/*/run/

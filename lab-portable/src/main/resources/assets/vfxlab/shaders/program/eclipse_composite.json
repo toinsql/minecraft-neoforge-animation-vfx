@@ -1,0 +1,8 @@
+{
+  "blend": {"func": "add", "srcrgb": "one", "dstrgb": "one", "srcalpha": "zero", "dstalpha": "one"},
+  "vertex": "vfxlab:eclipse_screen",
+  "fragment": "vfxlab:eclipse_composite",
+  "attributes": ["Position"],
+  "samplers": [{"name": "DiffuseSampler"}],
+  "uniforms": []
+}

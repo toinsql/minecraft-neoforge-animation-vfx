@@ -1,0 +1,7 @@
+{
+  "vertex": "vfxlab:eclipse_screen",
+  "fragment": "vfxlab:eclipse_blur",
+  "attributes": ["Position"],
+  "samplers": [{"name": "DiffuseSampler"}],
+  "uniforms": [{"name": "Direction", "type": "float", "count": 2, "values": [1.0, 0.0]}]
+}

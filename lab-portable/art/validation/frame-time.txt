@@ -1,0 +1,2 @@
+VFX bench ON frames=4345 p50=11.72ms p95=24.89ms resolution=854x480 graphics=fancy peakVisible=1 peakMossEstimate=11 peakTrailSamples=0
+VFX bench OFF frames=5653 p50=10.05ms p95=15.18ms resolution=854x480 graphics=fancy peakVisible=0 peakMossEstimate=0 peakTrailSamples=0

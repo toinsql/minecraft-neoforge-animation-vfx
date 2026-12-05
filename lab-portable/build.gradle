@@ -1,0 +1,311 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = '1.0.0'
+group = 'dev.vfxlab'
+base.archivesName = 'vfxlab'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+def qaServer = providers.gradleProperty('qaServer')
+def automatedSmoke = providers.gradleProperty('qaSmoke')
+def automatedBenchmark = providers.gradleProperty('qaBenchmark')
+def automatedEclipseSmoke = providers.gradleProperty('qaEclipseSmoke')
+def copperCaptures = providers.gradleProperty('copperCaptures')
+        .orElse('F:/Minecraft/Auditoria VFX/Combo de Cobre')
+def tempestCaptures = providers.gradleProperty('tempestCaptures')
+        .orElse('F:/Minecraft/Auditoria VFX/Coracao da Tempestade')
+def tempestFrames = providers.gradleProperty('tempestFrames')
+def tempestBenchmark = providers.gradleProperty('tempestBenchmark')
+def tempestHudMiss = providers.gradleProperty('tempestHudMiss')
+def tempestLeftHand = providers.gradleProperty('tempestLeftHand')
+def tempestLean = providers.gradleProperty('tempestLean')
+def tempestMultiClient = providers.gradleProperty('tempestMultiClient')
+def tempestDaylight = providers.gradleProperty('tempestDaylight')
+def tempestReviewPort = providers.gradleProperty('tempestReviewPort').orElse('25581').get()
+def tempestReviewDirectory = "run/tempest-review-${tempestReviewPort}"
+
+sourceSets {
+    smoke {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.runtimeClasspath
+    }
+}
+
+repositories {
+    maven {
+        name = 'GeckoLib'
+        url = uri('https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/')
+        content { includeGroup('software.bernie.geckolib') }
+    }
+    maven {
+        name = 'RedlanceMinecraft'
+        url = uri('https://repo.redlance.org/public')
+        content {
+            includeGroup('com.zigythebird.playeranim')
+            includeGroup('com.zigythebird')
+        }
+    }
+}
+
+dependencies {
+    implementation 'software.bernie.geckolib:geckolib-neoforge-1.21.1:4.9.5'
+    implementation('com.zigythebird.playeranim:PlayerAnimationLibNeo:1.1.6+mc.1.21.1') {
+        // The NeoForge release contains PAL Core and its packaged runtime libraries.
+        // Its Maven graph also declares newer versions of Minecraft's shared libraries.
+        transitive = false
+    }
+    compileOnly('com.zigythebird:mochafloats:4.1.0') { transitive = false }
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.0'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+neoForge {
+    version = '21.1.267'
+    runs {
+        configureEach { logLevel = org.slf4j.event.Level.INFO }
+        client {
+            client()
+            gameDirectory = project.file('run/client')
+        }
+        observer {
+            client()
+            gameDirectory = project.file('run/observer')
+            programArguments.addAll('--username', 'QuartzObserver')
+            jvmArgument '-Xmx2G'
+            if (qaServer.present) {
+                programArguments.addAll('--quickPlayMultiplayer', qaServer.get())
+                systemProperty 'vfxlab.qaAddress', qaServer.get()
+            }
+            if (automatedSmoke.present || automatedBenchmark.present || automatedEclipseSmoke.present) {
+                systemProperty 'vfxlab.qaSmoke', 'true'
+            }
+            if (automatedBenchmark.present) systemProperty 'vfxlab.qaBenchmark', 'true'
+            if (automatedEclipseSmoke.present) systemProperty 'vfxlab.qaEclipseSmoke', 'true'
+        }
+        witness {
+            client()
+            gameDirectory = project.file('run/witness')
+            programArguments.addAll('--username', 'QuartzWitness')
+            jvmArgument '-Xmx2G'
+            if (qaServer.present) {
+                programArguments.addAll('--quickPlayMultiplayer', qaServer.get())
+                systemProperty 'vfxlab.qaAddress', qaServer.get()
+            }
+            if (automatedSmoke.present || automatedEclipseSmoke.present) {
+                systemProperty 'vfxlab.qaSmoke', 'true'
+                systemProperty 'vfxlab.qaWitness', 'true'
+            }
+            if (automatedEclipseSmoke.present) systemProperty 'vfxlab.qaEclipseSmoke', 'true'
+        }
+        server {
+            server()
+            gameDirectory = project.file('run/server')
+            programArgument '--nogui'
+        }
+        arena {
+            server()
+            gameDirectory = project.file('run/arena')
+            jvmArgument '-Xmx1500m'
+            systemProperty 'vfxlab.qaArena', 'true'
+            programArgument '--nogui'
+        }
+        arenaClient {
+            client()
+            gameDirectory = project.file('run/arena-client')
+            programArguments.addAll('--username', 'QuartzTester', '--quickPlayMultiplayer', '127.0.0.1:25577')
+            jvmArgument '-Xmx2G'
+        }
+        extremeServer {
+            server()
+            gameDirectory = project.file('run/extreme-server')
+            jvmArgument '-Xmx1500m'
+            systemProperty 'vfxlab.qaArena', 'true'
+            systemProperty 'vfxlab.qaExtreme', 'true'
+            programArgument '--nogui'
+        }
+        extremeClient {
+            client()
+            gameDirectory = project.file('run/extreme-client')
+            programArguments.addAll('--username', 'QuartzExtreme', '--quickPlayMultiplayer', '127.0.0.1:25578',
+                    '--width', '854', '--height', '480')
+            jvmArgument '-Xmx2G'
+            systemProperty 'vfxlab.qaExtreme', 'true'
+        }
+        copperServer {
+            server()
+            gameDirectory = project.file('run/copper-server')
+            jvmArgument '-Xmx1200m'
+            systemProperty 'vfxlab.qaCopper', 'true'
+            programArgument '--nogui'
+        }
+        copperActor {
+            client()
+            gameDirectory = project.file('run/copper-actor')
+            jvmArgument '-Xmx1400m'
+            systemProperty 'vfxlab.qaCopper', 'true'
+            systemProperty 'vfxlab.copperCaptures', copperCaptures.get()
+            programArguments.addAll('--username', 'CopperActor', '--quickPlayMultiplayer', '127.0.0.1:25579',
+                    '--width', '1100', '--height', '660')
+        }
+        copperWitness {
+            client()
+            gameDirectory = project.file('run/copper-witness')
+            jvmArgument '-Xmx1400m'
+            systemProperty 'vfxlab.qaCopper', 'true'
+            systemProperty 'vfxlab.qaCopperWitness', 'true'
+            systemProperty 'vfxlab.copperCaptures', copperCaptures.get()
+            programArguments.addAll('--username', 'CopperWitness', '--quickPlayMultiplayer', '127.0.0.1:25579',
+                    '--width', '1100', '--height', '660')
+        }
+        tempestServer {
+            server()
+            gameDirectory = project.file(tempestFrames.present ? "${tempestReviewDirectory}-server" : 'run/tempest-server')
+            systemProperty 'vfxlab.qaTempest', 'true'
+            if (tempestFrames.present) {
+                jvmArgument '-XX:ActiveProcessorCount=3'
+                if (tempestDaylight.present) systemProperty 'vfxlab.qaTempestDaylight', 'true'
+            }
+            jvmArgument '-Xmx1200m'
+            programArgument '--nogui'
+        }
+        ['TempestActor', 'TempestWitness', 'TempestPose'].each { camera ->
+            create(camera.uncapitalize()) {
+                client()
+                gameDirectory = project.file((tempestFrames.present ? "${tempestReviewDirectory}-" : 'run/tempest-')
+                        + camera.substring(7).toLowerCase(java.util.Locale.ROOT))
+                systemProperty 'vfxlab.qaTempest', 'true'
+                systemProperty 'vfxlab.tempestCaptures', tempestCaptures.get()
+                systemProperty 'vfxlab.tempestCamera', camera
+                if (camera == 'TempestActor' && tempestBenchmark.present) {
+                    systemProperty 'vfxlab.tempestBenchmark', 'true'
+                }
+                if (tempestFrames.present) {
+                    systemProperty 'vfxlab.tempestFrames', 'true'
+                    systemProperty 'vfxlab.tempestReviewPort', tempestReviewPort
+                    if (tempestHudMiss.present) systemProperty 'vfxlab.tempestHudMiss', 'true'
+                    if (tempestLeftHand.present) systemProperty 'vfxlab.tempestLeftHand', 'true'
+                    if (camera == 'TempestActor' && !tempestMultiClient.present) {
+                        systemProperty 'vfxlab.tempestSingleClient', 'true'
+                    }
+                    jvmArgument tempestLean.present ? '-XX:ActiveProcessorCount=2' : '-XX:ActiveProcessorCount=3'
+                }
+                if (tempestLean.present) {
+                    jvmArgument '-Xms96m'
+                    jvmArgument '-Xmx900m'
+                    jvmArgument '-XX:TieredStopAtLevel=1'
+                    jvmArgument '-XX:ReservedCodeCacheSize=96m'
+                } else {
+                    jvmArgument '-Xmx1450m'
+                }
+                programArguments.addAll('--username', camera, '--quickPlayMultiplayer',
+                        tempestFrames.present ? "127.0.0.1:${tempestReviewPort}" : '127.0.0.1:25580',
+                        '--width', tempestFrames.present ? '854' : '1100', '--height', tempestFrames.present ? '480' : '660')
+            }
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = project.file('run/gametest')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'vfxlab'
+        }
+    }
+    mods {
+        vfxlab {
+            sourceSet(sourceSets.main)
+            sourceSet(sourceSets.smoke)
+        }
+    }
+}
+
+tasks.named('prepareArenaRun') {
+    doLast {
+        def target = file('run/arena/server.properties')
+        if (!target.exists()) {
+            target.parentFile.mkdirs()
+            target.bytes = file('tools/arena-server.properties').bytes
+        }
+    }
+}
+
+tasks.named('prepareExtremeServerRun') {
+    doLast {
+        def target = file('run/extreme-server/server.properties')
+        if (!target.exists()) {
+            target.parentFile.mkdirs()
+            target.setText(file('tools/arena-server.properties').getText('UTF-8')
+                .replace('server-port=25577', 'server-port=25578')
+                .replace('level-name=quartz-arena', 'level-name=quartz-extreme')
+                .replace('allow-flight=true', 'allow-flight=true\nallow-nether=true'), 'UTF-8')
+        }
+    }
+}
+
+tasks.named('prepareCopperServerRun') {
+    doLast {
+        def target = file('run/copper-server/server.properties')
+        if (!target.exists()) {
+            target.parentFile.mkdirs()
+            target.setText(file('tools/arena-server.properties').getText('UTF-8')
+                    .replace('server-port=25577', 'server-port=25579')
+                    .replace('level-name=quartz-arena', 'level-name=copper-stage'), 'UTF-8')
+        }
+    }
+}
+
+def tempestServerProperties = {
+    def review = tempestFrames.present
+    def target = file(review ? "${tempestReviewDirectory}-server/server.properties" : 'run/tempest-server/server.properties')
+    if (review || !target.exists()) {
+        target.parentFile.mkdirs()
+        def settings = file('tools/arena-server.properties').getText('UTF-8')
+                .replace('server-port=25577', review ? "server-port=${tempestReviewPort}" : 'server-port=25580')
+                .replace('level-name=quartz-arena', 'level-name=tempest-stage')
+        target.setText(settings + (review ? '\nmax-tick-time=180000\n' : ''), 'UTF-8')
+    }
+    def lines = target.readLines('UTF-8')
+    def port = review ? tempestReviewPort : '25580'
+    if (!lines.contains('server-ip=127.0.0.1') || !lines.contains("server-port=${port}".toString())) {
+        throw new GradleException("A arena Tempestade exige 127.0.0.1:${port} em ${target}.")
+    }
+}
+tasks.named('prepareTempestServerRun') {
+    doLast {
+        tempestServerProperties()
+    }
+}
+tasks.named('runTempestServer') {
+    doFirst {
+        tempestServerProperties()
+    }
+}
+
+def testClientDirectories = [
+    Client: 'run/client', Observer: 'run/observer', Witness: 'run/witness', ArenaClient: 'run/arena-client',
+    ExtremeClient: 'run/extreme-client', CopperActor: 'run/copper-actor', CopperWitness: 'run/copper-witness'
+]
+['Actor', 'Pose', 'Witness'].each { role ->
+    testClientDirectories["Tempest${role}"] = (tempestFrames.present ? tempestReviewDirectory : 'run/tempest') +
+            "-${role.toLowerCase(java.util.Locale.ROOT)}"
+}
+testClientDirectories.each { runName, directory ->
+    tasks.named("prepare${runName}Run") {
+        doLast {
+            def options = file("${directory}/options.txt")
+            options.parentFile.mkdirs()
+            def required = [onboardAccessibility: 'false', narrator: '0', soundCategory_music: '0.0']
+            def existing = options.exists() ? options.readLines('UTF-8') : ['version:3955']
+            def lines = existing.findAll { line ->
+                !required.keySet().any { key -> line.startsWith("${key}:") }
+            } + required.collect { key, value -> "${key}:${value}" }
+            if (lines != existing) options.setText(lines.join('\n') + '\n', 'UTF-8')
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+test {
+    useJUnitPlatform()
+    testLogging { events 'passed', 'skipped', 'failed' }
+}
+

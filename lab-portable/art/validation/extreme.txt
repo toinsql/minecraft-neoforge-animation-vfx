@@ -1,0 +1,16 @@
+exact frame additive bloom pixelsRaised=43277 pixelsDarkened=0
+Fabulous third person captured with active PAL cast
+occlusion openMaskPixels=6695 hiddenMaskPixels=0
+minimal mossEmissions=0 allMossEmissions=8
+stress OFF frames=3750 p50=2.67ms p95=6.91ms framebuffer=854x480 graphics=fabulous peakVisible=0 peakMossEstimate=0 peakTrailSamples=0 bloomSourceCap=0
+stress EMISSIVE frames=3327 p50=2.92ms p95=7.96ms framebuffer=854x480 graphics=fabulous peakVisible=16 peakMossEstimate=0 peakTrailSamples=0 bloomSourceCap=0
+24 casts and 24 duplicates produced 16 visible cues, four detailed
+stress BLOOM frames=3793 p50=2.74ms p95=6.74ms framebuffer=854x480 graphics=fabulous peakVisible=16 peakMossEstimate=0 peakTrailSamples=0 bloomSourceCap=4
+resource reload released active effect and GPU targets
+resource reload rebuilt shaders and emitted bloom
+dimension change cleared active effect and GPU targets
+reconnect clean to dedicated server
+cast after reconnect rendered with resized mask 1024x576
+Fabulous daylight and larger framebuffer captured
+expired effect no longer renders
+suite

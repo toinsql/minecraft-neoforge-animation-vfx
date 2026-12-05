@@ -1,0 +1,6 @@
+{
+  "item.vfxlab.copper_flame": "Copperforge Sword",
+  "item.vfxlab.storm_heart": "Stormheart",
+  "entity.vfxlab.automaton": "Quartz Automaton",
+  "commands.vfxlab.automaton": "Automaton spawned. Run vfxlab automaton as it to activate it."
+}
